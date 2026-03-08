@@ -1,0 +1,5 @@
+Weather Data Pipeline Report
+---------------------------
+Total Weather Records: 2
+Total API Calls: 3
+Data Quality Issues: 0
